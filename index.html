@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="دعوة زفاف رقية وعبدالرحمن">
+<meta property="og:title" content="دعوة رقية وعبدالرحمن">
+<meta property="og:description" content="ارفع الحمولة وشوف تفاصيل الحفل">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fbf4e6">
+<title>دعوة رقية وعبدالرحمن</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout: one 390x800 invitation card scaled to fit any screen. Crane on top, the load rests on the ground bar above the pull slider, the details fade in between once the load is lifted. Single look by choice: off-white paper, black, safety gold. */
+:root{
+  --paper:#fbf4e6;
+  --ink:#141414;
+  --ink-soft:#2b2b2b;
+  --ink-mute:#4a4a4a;
+  --gold:#e09f3e;
+  --gold-deep:#c98a2c;
+  --red:#c1272d;
+  --rule:#b9b2a3;
+  --sling:#2b2118;
+  --display:'Aref Ruqaa',serif;
+  --body:Tajawal,'Segoe UI',Tahoma,sans-serif;
+  --quran:'Amiri Quran','Scheherazade New',serif;
+  color-scheme:light;
+}
+html,body{height:100%}
+body{
+  margin:0;
+  box-sizing:border-box;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  overflow:hidden;
+}
+.fit{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.frame{position:relative;width:390px;height:800px;flex:none}
+.stage{position:absolute;left:0;top:0;width:390px;height:800px;transform-origin:0 0;-webkit-user-select:none;user-select:none}
+.scene{position:absolute;left:0;top:0;pointer-events:none}
+.details{
+  position:absolute;left:0;top:170px;width:390px;height:514px;box-sizing:border-box;padding:0 20px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  text-align:center;opacity:0;pointer-events:none;
+}
+.details p{margin:0}
+.basmala{font-family:var(--quran);font-size:22px;line-height:1.5;margin-bottom:10px!important}
+.verse{font-family:var(--quran);font-size:12px;line-height:1.85;color:var(--ink-soft)}
+.ref{font-family:var(--quran);font-size:12px;color:var(--ink-mute);margin-top:-6px!important}
+.invite{font-size:14.5px;font-weight:500;line-height:1.6;color:var(--ink-soft);margin-top:4px!important}
+.names{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(0,1fr);align-items:center;width:100%;margin-top:2px}
+.name{display:flex;flex-direction:column;align-items:center}
+.first{font-family:var(--display);font-weight:700;font-size:38px;line-height:1.3}
+.last{font-family:var(--display);font-weight:400;font-size:22px;line-height:1.3}
+.blossom{justify-self:center}
+.wish{font-size:14px;font-weight:500;color:var(--ink-soft)}
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);width:100%;margin-top:4px}
+.cell{display:flex;flex-direction:column;align-items:center;gap:2px;padding:0 8px;font-size:15px;font-weight:500;line-height:1.5}
+.cell:first-child{border-left:1px solid var(--rule)}
+.map{
+  min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 20px;border-radius:22px;
+  background:var(--ink);color:var(--paper);text-decoration:none;font-size:14px;font-weight:700;
+}
+.map:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.closing{font-family:var(--display);font-size:20px;line-height:1.5;margin-top:2px!important}
+.pull{position:absolute;left:28px;right:28px;top:706px}
+.cue{position:absolute;left:0;width:390px;top:760px;display:flex;flex-direction:column;align-items:center}
+.cue-ar{font-size:15px;font-weight:700;line-height:20px}
+.cue-en{font-size:12.5px;font-weight:500;letter-spacing:.5px;line-height:16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+input.range{-webkit-appearance:none;appearance:none;width:100%;height:48px;margin:0;background:transparent;cursor:grab;display:block}
+input.range:active{cursor:grabbing}
+input.range::-webkit-slider-runnable-track{height:48px;border-radius:24px;background:var(--ink)}
+input.range::-moz-range-track{height:48px;border-radius:24px;background:var(--ink)}
+input.range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:84px;height:48px;border-radius:24px;border:3px solid var(--paper);box-sizing:border-box;background:repeating-linear-gradient(90deg,var(--gold) 0,var(--gold) 8px,var(--gold-deep) 8px,var(--gold-deep) 10px)}
+input.range::-moz-range-thumb{width:84px;height:48px;border-radius:24px;border:3px solid var(--paper);box-sizing:border-box;background:repeating-linear-gradient(90deg,var(--gold) 0,var(--gold) 8px,var(--gold-deep) 8px,var(--gold-deep) 10px)}
+input.range:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="fit" id="fit">
+<div class="frame" id="frame">
+<main class="stage" id="stage" lang="ar" dir="rtl">
+
+<svg class="scene" width="390" height="800" viewBox="0 0 390 800" fill="none" role="img" aria-label="ونش علوي يرفع حمولة على شكل قلب عند سحب الشريط">
+<rect x="0" y="4" width="390" height="10" fill="#141414"/>
+<rect x="10" y="14" width="28" height="30" fill="#141414"/>
+<rect x="352" y="14" width="28" height="30" fill="#141414"/>
+<circle cx="24" cy="49" r="5.5" fill="#e09f3e"/>
+<circle cx="366" cy="49" r="5.5" fill="#e09f3e"/>
+<rect x="10" y="32" width="370" height="18" fill="#e09f3e"/>
+<path d="M10 50 L84 32 L158 50 L232 32 L306 50 L380 32" stroke="#141414" stroke-width="2"/>
+<g id="trolley" transform="translate(150 0)">
+<rect x="-36" y="14" width="72" height="18" rx="3" fill="#141414"/>
+<circle cx="-22" cy="36" r="4" fill="#141414"/>
+<circle cx="22" cy="36" r="4" fill="#141414"/>
+<rect x="-20" y="50" width="40" height="14" rx="3" fill="#141414"/>
+<path id="rope" d="M0 64 V596" stroke="#2b2118" stroke-width="2.5"/>
+<g id="hook" transform="translate(0 596)">
+<path d="M0 28 L-42 42 M0 28 L42 42" stroke="#2b2118" stroke-width="1.8"/>
+<rect x="-14" y="0" width="28" height="20" rx="4" fill="#141414"/>
+<circle cx="0" cy="10" r="4.5" fill="#e09f3e"/>
+<path d="M0 20 V28 C0 40 -12 40 -12 31" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(0 40)">
+<rect x="-48" y="0" width="96" height="52" rx="3" fill="#e09f3e" stroke="#141414" stroke-width="2.5"/>
+<path d="M-48 17 H48 M-48 35 H48" stroke="#141414" stroke-width="1.4" opacity="0.5"/>
+<circle cx="-42" cy="6" r="2.5" fill="#fbf4e6" stroke="#141414" stroke-width="1.3"/>
+<circle cx="42" cy="6" r="2.5" fill="#fbf4e6" stroke="#141414" stroke-width="1.3"/>
+<g transform="translate(0 1) scale(0.5)">
+<path d="M0 82 C-34 58 -36 28 -16 22 C-6 19 0 26 0 32 C0 26 6 19 16 22 C36 28 34 58 0 82 Z" fill="#141414"/>
+</g>
+</g>
+</g>
+</g>
+<rect x="0" y="688" width="390" height="5" fill="#141414"/>
+<ellipse id="shade" cx="150" cy="684" rx="44" ry="4" fill="#141414" opacity="0.16"/>
+</svg>
+
+<section class="details" id="details" aria-label="تفاصيل الدعوة">
+<p class="basmala">بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ</p>
+<p class="verse">﴿ وَمِنۡ ءَايَٰتِهِۦٓ أَنۡ خَلَقَ لَكُم مِّنۡ أَنفُسِكُمۡ أَزۡوَٰجٗا لِّتَسۡكُنُوٓاْ إِلَيۡهَا وَجَعَلَ بَيۡنَكُم مَّوَدَّةٗ وَرَحۡمَةًۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتٖ لِّقَوۡمٖ يَتَفَكَّرُونَ ﴾</p>
+<p class="ref">[الروم: 21]</p>
+<p class="invite">بصادق الودّ والمحبة نتشرف بدعوتكم<br>إلى حفل زفاف</p>
+<div class="names">
+<div class="name"><span class="first">عبدالرحمن</span><span class="last">ناصر</span></div>
+<svg class="blossom" width="26" height="26" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+<circle cx="15" cy="7" r="5" fill="#e09f3e"/><circle cx="15" cy="23" r="5" fill="#e09f3e"/><circle cx="7" cy="15" r="5" fill="#e09f3e"/><circle cx="23" cy="15" r="5" fill="#e09f3e"/><circle cx="15" cy="15" r="4" fill="#141414"/>
+</svg>
+<div class="name"><span class="first">رقية</span><span class="last">عبدالعزيز</span></div>
+</div>
+<p class="wish">وذلك بمشيئة الله تعالى</p>
+<div class="info">
+<div class="cell">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2" stroke="#141414" stroke-width="1.6"/><path d="M3.5 10 H20.5 M8 3 V7 M16 3 V7" stroke="#141414" stroke-width="1.6" stroke-linecap="round"/></svg>
+<span>يوم الجمعة</span>
+<span>22.01.2027</span>
+<span>الساعة ٣:٠٠ عصرًا</span>
+</div>
+<div class="cell">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21 C12 21 5 14 5 9.5 a7 7 0 0 1 14 0 C19 14 12 21 12 21 Z" stroke="#141414" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.4" fill="#141414"/></svg>
+<span>قاعة لاجاردا</span>
+<span>فندق النصر للقوات المسلحة</span>
+<span>سموحة، الإسكندرية</span>
+</div>
+</div>
+<a class="map" id="map" href="https://www.google.com/maps/search/?api=1&amp;query=La+Garda+Al+Nasr+Hotel+Armed+Forces+Smouha+Alexandria" target="_blank" rel="noopener">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22 C12 22 5 14.5 5 9.5 a7 7 0 0 1 14 0 C19 14.5 12 22 12 22 Z" fill="#e09f3e"/><circle cx="12" cy="9.5" r="2.6" fill="#141414"/></svg>
+الموقع على الخريطة
+</a>
+<p class="closing">وبحضوركم يتم لنا الفرح والسرور</p>
+</section>
+
+<div class="pull" dir="ltr">
+<label class="sr" for="pull">ارفع الحمولة</label>
+<input id="pull" class="range" type="range" min="0" max="100" step="1" value="0">
+</div>
+<div class="cue" dir="rtl">
+<span class="cue-ar">ارفع الحمولة</span>
+<span class="cue-en" dir="ltr">Lift the load</span>
+</div>
+
+</main>
+</div>
+</div>
+
+<script>
+(function () {
+  var W = 390, H = 800;
+  var fit = document.getElementById('fit');
+  var frame = document.getElementById('frame');
+  var stage = document.getElementById('stage');
+  var input = document.getElementById('pull');
+  var details = document.getElementById('details');
+  var trolley = document.getElementById('trolley');
+  var rope = document.getElementById('rope');
+  var hook = document.getElementById('hook');
+  var shade = document.getElementById('shade');
+  var map = document.getElementById('map');
+
+  map.href = 'https://www.google.com/maps/search/?api=1&query=' +
+    encodeURIComponent('قاعة لاجاردا فندق النصر للقوات المسلحة سموحة الإسكندرية');
+
+  function fitStage() {
+    var s = Math.min(fit.clientWidth / W, fit.clientHeight / H, 1.6);
+    if (!(s > 0)) s = 1;
+    frame.style.width = (W * s) + 'px';
+    frame.style.height = (H * s) + 'px';
+    stage.style.transform = 'scale(' + s + ')';
+  }
+
+  function render(p) {
+    var tx = 150 + 45 * p;
+    var ht = 596 - 518 * p;
+    trolley.setAttribute('transform', 'translate(' + tx + ' 0)');
+    hook.setAttribute('transform', 'translate(0 ' + ht + ')');
+    rope.setAttribute('d', 'M0 64 V' + ht);
+    shade.setAttribute('cx', tx);
+    shade.setAttribute('rx', 44 - 22 * p);
+    var r = Math.max(0, Math.min(1, (p - 0.85) / 0.15));
+    details.style.opacity = r;
+    details.style.pointerEvents = r > 0.5 ? 'auto' : 'none';
+  }
+
+  function onInput() {
+    var p = Number(input.value) / 100;
+    if (p > 0.97) { p = 1; input.value = 100; }
+    render(p);
+  }
+
+  input.addEventListener('input', onInput);
+  input.addEventListener('change', onInput);
+  window.addEventListener('resize', fitStage);
+  if (window.ResizeObserver) new ResizeObserver(fitStage).observe(fit);
+  fitStage();
+  onInput();
+})();
+</script>
+</body>
+</html>
